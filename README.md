@@ -32,6 +32,6 @@ Open http://localhost:8080 in your browser. The smoke check constructs the lands
 - `src/tailoring.js`, `src/footwear.js` — costume surface helpers.
 - `world.js`, `demo.js` — standalone scene assembly and camera playback.
 
-The scene kit uses Three.js r178, the same revision as the V23 production. The accompanying license notices are preserved for the original project's avatar and Rocketbox dependencies; no model binaries or recorded media are bundled here.
+The scene kit uses Three.js r178, the same revision as the V23 production. Pennant V23 is a ShaderLab project by **Adhithyan S**. Original project code is covered by the root MIT license. The separate [third-party notices](third-party-licenses/) acknowledge upstream avatar and Rocketbox assets used in the production workflow; no model binaries or recorded media are bundled here.
 
 Built by **Adhithyan S · ShaderLab**.
